@@ -6,7 +6,7 @@
 
 Agentic AI · RAG Reliability · Multimodal Systems
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jeongwon_Park-0A66C2?style=flat-square)](https://www.linkedin.com/in/jeongwon-park-327276394/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jeongwon_Park-0A66C2?style=flat-square)](https://www.linkedin.com/in/jeongwonericpark/)
 [![Email](https://img.shields.io/badge/Email-mbb11974@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mbb11974@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-jeongwonericpark-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jeongwonericpark)
 
@@ -108,7 +108,7 @@ Quantified how RAG fails in the Korean port-safety regulation domain when retrie
 ## Links
 
 - **Email** — [mbb11974@gmail.com](mailto:mbb11974@gmail.com)
-- **LinkedIn** — [linkedin.com/in/jeongwon-park-327276394](https://www.linkedin.com/in/jeongwon-park-327276394/)
+- **LinkedIn** — [linkedin.com/in/jeongwonericpark](https://www.linkedin.com/in/jeongwonericpark/)
 - **GitHub** — [github.com/jeongwonericpark](https://github.com/jeongwonericpark)
 
 <div align="center">

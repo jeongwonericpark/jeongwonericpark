@@ -8,7 +8,7 @@ Agentic AI · RAG Reliability · Multimodal Systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jeongwon_Park-0A66C2?style=flat-square)](https://www.linkedin.com/in/jeongwon-park-327276394/)
 [![Email](https://img.shields.io/badge/Email-mbb11974@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mbb11974@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-jeongwonbahk-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jeongwonbahk)
+[![GitHub](https://img.shields.io/badge/GitHub-jeongwonericpark-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jeongwonericpark)
 
 </div>
 
@@ -42,7 +42,7 @@ Quantified how RAG fails in the Korean port-safety regulation domain when retrie
 - **Abstention trades danger for safety.** An abstention prompt cut errors by more than half (→ **52.9%** / **25.0%**), moving wrong answers to abstentions rather than to correct answers.
 - **Selective use matters.** Under normal retrieval, short-answer accuracy was 99.2% → 97.6%, while 11.0% of explanatory responses abstained unnecessarily — so it fits as a safety mechanism enabled when retrieval confidence is low, not always-on.
 
-➡️ [Paper, code & results](https://github.com/jeongwonbahk/2026-smart-maritime-logistics)
+➡️ [Paper, code & results](https://github.com/jeongwonericpark/2026-smart-maritime-logistics)
 
 ---
 
@@ -50,10 +50,10 @@ Quantified how RAG fails in the Korean port-safety regulation domain when retrie
 
 | Project | Summary | Stack |
 |:--|:--|:--|
-| **[2026-smart-maritime-logistics](https://github.com/jeongwonbahk/2026-smart-maritime-logistics)** | RAG hallucination & abstention-based defense under evidence pollution (ACK 2026, first author) + Streamlit Risk Score verification demo | Python · ChromaDB · GPT-4o-mini · Streamlit |
-| **[aws-agentic-ai-bootcamp](https://github.com/jeongwonbahk/aws-agentic-ai-bootcamp)** | Serverless agentic AI: A2A multi-agent manufacturing workflow, menu-ordering AI chatbot, and AWS training certifications | AWS Lambda · Amazon Bedrock · Strands SDK · React |
-| **[dream-achiever](https://github.com/jeongwonbahk/dream-achiever)** | Goal & emotion tracking backend with a Gemini-powered chatbot that injects recent records as context | FastAPI · SQLAlchemy · Gemini API |
-| **[deep-learning-song-recommender](https://github.com/jeongwonbahk/deep-learning-song-recommender)** | CNN (VGG16) scene classification + HSV brightness mood analysis for image-based music recommendations | TensorFlow/Keras · OpenCV · Python |
+| **[2026-smart-maritime-logistics](https://github.com/jeongwonericpark/2026-smart-maritime-logistics)** | RAG hallucination & abstention-based defense under evidence pollution (ACK 2026, first author) + Streamlit Risk Score verification demo | Python · ChromaDB · GPT-4o-mini · Streamlit |
+| **[aws-agentic-ai-bootcamp](https://github.com/jeongwonericpark/aws-agentic-ai-bootcamp)** | Serverless agentic AI: A2A multi-agent manufacturing workflow, menu-ordering AI chatbot, and AWS training certifications | AWS Lambda · Amazon Bedrock · Strands SDK · React |
+| **[dream-achiever](https://github.com/jeongwonericpark/dream-achiever)** | Goal & emotion tracking backend with a Gemini-powered chatbot that injects recent records as context | FastAPI · SQLAlchemy · Gemini API |
+| **[deep-learning-song-recommender](https://github.com/jeongwonericpark/deep-learning-song-recommender)** | CNN (VGG16) scene classification + HSV brightness mood analysis for image-based music recommendations | TensorFlow/Keras · OpenCV · Python |
 
 ---
 
@@ -109,7 +109,7 @@ Quantified how RAG fails in the Korean port-safety regulation domain when retrie
 
 - **Email** — [mbb11974@gmail.com](mailto:mbb11974@gmail.com)
 - **LinkedIn** — [linkedin.com/in/jeongwon-park-327276394](https://www.linkedin.com/in/jeongwon-park-327276394/)
-- **GitHub** — [github.com/jeongwonbahk](https://github.com/jeongwonbahk)
+- **GitHub** — [github.com/jeongwonericpark](https://github.com/jeongwonericpark)
 
 <div align="center">
 <sub>Thanks for stopping by — feel free to reach out by email or LinkedIn.</sub>
